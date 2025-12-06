@@ -1,0 +1,28 @@
+
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#94a3b8; --text:#e6eef8;
+      --radius:12px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%; margin:0; background:linear-gradient(180deg,#071025 0%,var(--bg) 100%); color:var(--text);}
+    .container{max-width:1100px;margin:40px auto;padding:28px;}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .logo{font-weight:700;color:var(--accent);letter-spacing:0.6px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06)); padding:22px;border-radius:var(--radius);box-shadow: 0 6px 24px rgba(2,6,23,0.6);}
+    .intro h1{margin:0 0 8px;font-size:34px}
+    .intro p{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#042027;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+    .avatar{display:flex;justify-content:center;align-items:center;height:100%;border-radius:12px;overflow:hidden}
+    .avatar svg{width:100%;height:100%;display:block}
+    section{margin-top:22px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .project{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .project h3{margin:8px 0 6px;font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+    footer{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted);font-size:13px;text-align:center}
+    @media(max-width:880px){ .hero{grid-template-columns:1fr;}.container{margin:18px;padding:18px}}
